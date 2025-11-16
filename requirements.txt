@@ -1,0 +1,8 @@
+# Python requirements for Music Box
+# Install with: pip3 install -r requirements.txt
+
+# Sense HAT library for LED matrix and joystick
+sense-hat>=2.2.0
+
+# MPD client library for music playback control
+python-mpd2>=3.0.0
